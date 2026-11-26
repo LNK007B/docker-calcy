@@ -2,7 +2,7 @@
 
 A Java servlet calculator, packaged into a Docker image with a multi-stage build and deployed by a Jenkins pipeline.
 
-![Calculator result](screenshot.png)
+![Calculator result](Screenshot.png)
 
 ![Successful Jenkins run](jenki-success.png)
 
